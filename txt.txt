@@ -2,3 +2,11 @@ cd ~/smart-panel
 git fetch origin main
 git reset --hard origin/main
 touch tmp/restart.txt
+
+
+
+
+npm run build 2>&1 
+ git add -A    
+ git commit -m "Procfile: run start.sh so migrations execute on deploy"
+  git push  

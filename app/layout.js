@@ -32,7 +32,7 @@ export async function generateMetadata() {
         title: {
             default:
                 settings?.metaTitle ||
-                "Smart Panel Nepal | Prefab Panel Nepal Pvt. Ltd. | The Smart Way to Build",
+                "Smart Panel | Prefab Panel Nepal Pvt. Ltd. | The Smart Way to Build",
             template: `%s | ${settings?.companyName || "Smart Panel"} Nepal`,
         },
         description: settings?.metaDescription || settings?.aboutSummary,

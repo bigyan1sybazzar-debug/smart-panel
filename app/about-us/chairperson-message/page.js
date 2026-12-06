@@ -1,4 +1,3 @@
-import Image from "next/image";
 import PageHero from "@/components/PageHero";
 import { readDB } from "@/lib/db";
 
@@ -15,14 +14,14 @@ export default function ChairpersonPage() {
       <PageHero crumb="About Us" title="CEO Message" />
       <div className="container-page py-12 md:py-16 grid md:grid-cols-3 gap-8 md:gap-12 items-start">
         <div className="md:col-span-1 bg-white p-4 rounded-2xl border border-gray-200 shadow-sm text-center">
-          <div className="aspect-[4/5] rounded-xl overflow-hidden relative shadow-inner bg-gray-100 mb-4">
-            <Image
-              src={c.image || "/images/img/bimal-goasai.webp"}
-              alt={c.name}
-              fill
-              sizes="(max-width: 768px) 100vw, 33vw"
-              className="object-cover"
-              priority
+          <div className="aspect-[9/16] rounded-xl overflow-hidden relative shadow-inner bg-black mb-4">
+            <iframe
+              src="https://www.youtube.com/embed/D5z4h9SVVgA"
+              title={c.name ? `${c.name} - CEO Message` : "CEO Message"}
+              className="w-full h-full border-0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allowFullScreen
             />
           </div>
           <h3 className="font-display font-bold text-lg text-brand-blue-dark">{c.name}</h3>
