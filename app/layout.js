@@ -195,6 +195,7 @@ export default function RootLayout({ children }) {
                     type="application/ld+json"
                     dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
                 />
+                <meta name="business-profile-verification" content="nszQN5IfXTcjTAneQnjrIAuRLd4vZcuot_PSXOmS6Q8"></meta>
             </head>
             <body className="font-sans overflow-x-hidden">
                 <Header settings={settings} servicesList={servicesList} />
